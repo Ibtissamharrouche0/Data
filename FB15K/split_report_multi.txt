@@ -1,0 +1,62 @@
+INPUT	/home/harrouch/FB15/raw.kb
+TOTAL_TRIPLES	310116
+PUBLIC_TRIPLES	281305
+SENSITIVE_RELATIONS	4
+
+# Sensitive counts per relation
+/education/educational_institution/students_graduates./education/education/student	3229	file=education__educational_institution__students_graduates.__education__education__student.tsv
+/film/film/genre	8649	file=film__film__genre.tsv
+/people/person/profession	13382	file=people__person__profession.tsv
+/sports/sports_position/players./sports/sports_team_roster/team	3551	file=sports__sports_position__players.__sports__sports_team_roster__team.tsv
+
+# Top relations in original graph (by count)
+16391	/award/award_nominee/award_nominations./award/award_nomination/award_nominee
+15568	/film/film/release_date_s./film/film_regional_release_date/film_release_region
+14051	/award/award_nominee/award_nominations./award/award_nomination/award
+13382	/people/person/profession
+11069	/award/award_category/nominees./award/award_nomination/nominated_for
+11045	/film/actor/film./film/performance/film
+8649	/film/film/genre
+8491	/award/award_winner/awards_won./award/award_honor/award_winner
+7134	/music/genre/artists
+6483	/award/award_nominee/award_nominations./award/award_nomination/nominated_for
+6445	/film/film/other_crew./film/film_crew_gig/film_crew_role
+6070	/award/award_category/winners./award/award_honor/award_winner
+5834	/location/location/contains
+5097	/people/person/nationality
+4530	/people/person/gender
+4364	/common/topic/webpage./common/webpage/category
+4275	/people/person/places_lived./people/place_lived/location
+3887	/music/performance_role/track_performances./music/track_contribution/role
+3557	/people/person/spouse_s./people/marriage/type_of_union
+3551	/sports/sports_position/players./sports/sports_team_roster/team
+3536	/award/award_winning_work/awards_won./award/award_honor/award
+3440	/award/award_category/winners./award/award_honor/ceremony
+3337	/award/award_ceremony/awards_presented./award/award_honor/award_winner
+3229	/education/educational_institution/students_graduates./education/education/student
+3219	/education/educational_institution/students_graduates./education/education/major_field_of_study
+3125	/film/film/language
+3040	/award/award_winning_work/awards_won./award/award_honor/award_winner
+2901	/media_common/netflix_genre/titles
+2788	/education/educational_degree/people_with_this_degree./education/education/institution
+2783	/people/person/place_of_birth
+2744	/music/record_label/artist
+2711	/music/performance_role/regular_performances./music/group_membership/role
+2673	/film/film/country
+2643	/film/film_distributor/films_distributed./film/film_film_distributor_relationship/film
+2622	/olympics/olympic_sport/athletes./olympics/olympic_athlete_affiliation/country
+2483	/people/ethnicity/people
+2321	/influence/influence_node/influenced_by
+2283	/soccer/football_team/current_roster./soccer/football_roster_position/position
+2279	/soccer/football_team/current_roster./sports/sports_team_roster/position
+2227	/music/instrument/instrumentalists
+2157	/location/location/adjoin_s./location/adjoining_relationship/adjoins
+2040	/music/artist/track_contributions./music/track_contribution/role
+1749	/film/film/release_date_s./film/film_regional_release_date/film_release_distribution_medium
+1734	/film/film/production_companies
+1599	/music/performance_role/regular_performances./music/group_membership/group
+1573	/base/popstra/celebrity/friendship./base/popstra/friendship/participant
+1471	/film/film/estimated_budget./measurement_unit/dated_money_value/currency
+1432	/base/popstra/celebrity/dated./base/popstra/dated/participant
+1426	/tv/tv_program/regular_cast./tv/regular_tv_appearance/actor
+1417	/location/location/time_zones

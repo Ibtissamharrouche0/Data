@@ -3,7 +3,7 @@
 ## Quick Start
  
 ```bash
-cd data
+cd Preprocessing
  
 # NELL + FB15k-237
 pip install datasets
